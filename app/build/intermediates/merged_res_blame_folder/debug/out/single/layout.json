@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.lab7.app-mergeDebugResources-27:/layout/item_image.xml",
+        "source": "com.example.lab7.app-main-30:/layout/item_image.xml"
+    },
+    {
+        "merged": "com.example.lab7.app-mergeDebugResources-27:/layout/activity_main.xml",
+        "source": "com.example.lab7.app-main-30:/layout/activity_main.xml"
+    }
+]
